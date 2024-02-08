@@ -17,7 +17,7 @@ Your Project Description goes here.
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center"><img src="" width="250"><br />Rohit Ujgare(<a href="mailto:ru71276n@pace.edu">ru71276n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="![rohit photo](https://github.com/rohitujgare13/CS691/blob/3d45f89abe0a6dd2384906577f3ee10581883de6/WhatsApp%20Image%202024-02-07%20at%2002.29.11_30d398a0.jpg?raw=true)" width="250"><br />Jayaram Varre(<a href="mailto:student pace email id">JV50733n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="" width="250"><br />Jayaram Varre(<a href="mailto:student pace email id">JV50733n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
   <tr>
