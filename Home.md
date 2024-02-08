@@ -23,7 +23,7 @@ Your Project Description goes here.
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src=""><br />Charan Thatimalla(<a href="mailto:student pace email id">ct70632n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/rohitujgare13/CS691/blob/main/WhatsApp%20Image%202024-02-08%20at%203.36.25%20PM.jpeg"><br />Charan Thatimalla(<a href="mailto:student pace email id">ct70632n@pace.edu</a>)</td>
   </tr>
 </table>
 
