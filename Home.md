@@ -2,7 +2,7 @@ Welcome to the CS691 wiki!
 
 
 
-# Project Name - Pace University Capstone Project
+# Happy Moments - Pace University Capstone Project
 
 ***
 
