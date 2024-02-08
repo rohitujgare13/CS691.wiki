@@ -18,7 +18,7 @@ Your Project Description goes here.
   <tr>
     <td align="center" valign="center"><img src="https://github.com/rohitujgare13/CS691/blob/main/WhatsApp%20Image%202024-02-07%20at%2002.29.11_30d398a0.jpg" width="250"><br />Rohit Ujgare(<a href="mailto:ru71276n@pace.edu">ru71276n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/rohitujgare13/CS691/blob/main/8DA21766-68B3-41CC-B04E-A9E1A101814E_1_102_a.jpeg" width="250"><br />Jayaram Varre(<a href="mailto:student pace email id">JV50733n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Ramya Mynampati(<a href="mailto:student pace email id">rm66638n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
