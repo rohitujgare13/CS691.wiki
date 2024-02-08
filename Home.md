@@ -74,7 +74,7 @@ An overview of how you are going to implement this project goes here
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="" href="https://github.com/rohitujgare13/CS691/blob/main/Team%20agreement.pdf">Download Team Working Agreement as Word Document</a>
+<a id="" href="https://github.com/rohitujgare13/CS691/blob/main/Team%20agreement.pdf">DownloadTeam Working Agreement as PDF</a> | <a id="" href="https://github.com/rohitujgare13/CS691/blob/main/Team%20agreement.pdf">Download Team Working Agreement as Word Document</a>
 
 
 ***
