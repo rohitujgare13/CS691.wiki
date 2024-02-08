@@ -8,7 +8,7 @@ Welcome to the CS691 wiki!
 
 ## Project Description
 
-Your Project Description goes here.
+Our project aims to revolutionize elderly care by integrating tailored physical fitness programs with emotional support initiatives. Through collaborations with fitness professionals, counseling services, and community engagement, we strive to combat feelings of isolation and enhance overall well-being. Leveraging technology and continuous evaluation, we seek to empower elderly individuals to lead fulfilling lives, fostering resilience and meaningful connections within supportive communities.
 
 ***
 
