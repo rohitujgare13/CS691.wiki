@@ -21,7 +21,7 @@ Our project aims to revolutionize elderly care by integrating tailored physical 
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Ramya Mynampati(<a href="mailto:student pace email id">rm66638n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="" width="250"><br />sai vignan japa(<a href="mailto:student pace email id">sj15190n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/rohitujgare13/CS691/blob/main/vignan%20image.jpg" width="250"><br />sai vignan japa(<a href="mailto:student pace email id">sj15190n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/rohitujgare13/CS691/blob/main/Arshdeep%20image.jpg" width="250"><br />Arshdeep Singh(<a href="mailto:student pace email id">as51947n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/rohitujgare13/CS691/blob/main/WhatsApp%20Image%202024-02-08%20at%203.54.29%20PM.jpeg"><br />Charan Thatimalla(<a href="mailto:student pace email id">ct70632n@pace.edu</a>)</td>
   </tr>
