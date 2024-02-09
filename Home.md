@@ -69,9 +69,7 @@ An overview of how you are going to implement this project goes here
 <br />1b. <a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/sprint%200%20cs%20691%20ppt.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
-### Sprint Burndown Charts and Completed Tasks
 
-1. [Deliverable 1 Completed Tasks]()
 
 ### Team Working Agreement
 
