@@ -88,6 +88,7 @@ An overview of how you are going to implement this project goes here
 <br />3a. <a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/sprint%203%20ppt.pdf">View Deliverable 4 Presentation Slides as PDF</a>
 <br />3b. <a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/sprint%203%20ppt.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+### Deployment Manuel
 <br /><a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/Deployment_Manual_CT1.docx">Deployment Manuel </a>
 
 ### Team Working Agreement
