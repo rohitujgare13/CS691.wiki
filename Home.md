@@ -82,8 +82,13 @@ An overview of how you are going to implement this project goes here
 <br />2a. <a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/sprint%202%20cs%20691.pdf">View Deliverable 3 Presentation Slides as PDF</a>
 <br />2b. <a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/sprint%202%20cs%20691.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 
-
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### Presentation (Sprint 3 Reviews)
+<br />3 <a id="raw-url" href="https://youtu.be/-HZbj28g2gQ">Watch Deliverable 4 Presentation Video</a>
+<br />3a. <a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/sprint%203%20ppt.pdf">View Deliverable 4 Presentation Slides as PDF</a>
+<br />3b. <a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/sprint%203%20ppt.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+<br /><a id="raw-url" href="https://github.com/rohitujgare13/CS691/blob/main/Deployment_Manual_CT1.docx">Deployment Manuel </a>
 
 ### Team Working Agreement
 
